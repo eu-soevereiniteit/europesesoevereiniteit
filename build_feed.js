@@ -3,7 +3,7 @@ const fs = require("fs");
 const path = require("path");
 const vm = require("vm");
 
-const SITE = process.env.SITE_URL || "https://eu-soevereiniteit.github.io/europesesoevereiniteit/";
+const SITE = process.env.SITE_URL || "https://europesesoevereiniteit.eu/";
 const dir = __dirname;
 const ctx = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(dir, "news.js"), "utf8"), ctx);

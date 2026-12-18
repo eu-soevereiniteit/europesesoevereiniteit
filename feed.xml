@@ -2,8 +2,8 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Europese soevereiniteit nieuws</title>
-    <link>https://eu-soevereiniteit.github.io/europesesoevereiniteit/</link>
-    <atom:link href="https://eu-soevereiniteit.github.io/europesesoevereiniteit/feed.xml" rel="self" type="application/rss+xml"/>
+    <link>https://europesesoevereiniteit.eu/</link>
+    <atom:link href="https://europesesoevereiniteit.eu/feed.xml" rel="self" type="application/rss+xml"/>
     <description>De afgelopen twee weken kwamen er akkoorden over de digitale euro en militaire mobiliteit, vielen AWS en Azure onder de Digital Markets Act en stelde de Commissie het DiversifyEU-pakket voor. Inmiddels is al het SAFE-defensiegeld verdeeld en gaat op 1 januari het verbod op Russisch LNG in, terwijl de EU-begroting 2028–2034 naar januari schuift en er kritiek blijft op de Europese cloud- en AI-wet.</description>
     <language>nl</language>
     <lastBuildDate>Fri, 18 Dec 2026 19:00:00 GMT</lastBuildDate>
