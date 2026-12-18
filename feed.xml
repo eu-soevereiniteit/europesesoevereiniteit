@@ -4,9 +4,25 @@
     <title>Europese soevereiniteit nieuws</title>
     <link>https://eu-soevereiniteit.github.io/europesesoevereiniteit/</link>
     <atom:link href="https://eu-soevereiniteit.github.io/europesesoevereiniteit/feed.xml" rel="self" type="application/rss+xml"/>
-    <description>De afgelopen twee weken zijn grote stappen gezet: een akkoord over de digitale euro, AWS en Azure onder de Digital Markets Act, het DiversifyEU-pakket tegen eenzijdige afhankelijkheden en een akkoord over militaire mobiliteit. Tegelijk blijft de EU-begroting 2028–2034 hangen en wringt de afhankelijkheid van Amerikaanse chips in de AI-plannen.</description>
+    <description>De afgelopen twee weken kwamen er akkoorden over de digitale euro en militaire mobiliteit, vielen AWS en Azure onder de Digital Markets Act en stelde de Commissie het DiversifyEU-pakket voor. Inmiddels is al het SAFE-defensiegeld verdeeld en gaat op 1 januari het verbod op Russisch LNG in, terwijl de EU-begroting 2028–2034 naar januari schuift en er kritiek blijft op de Europese cloud- en AI-wet.</description>
     <language>nl</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Russisch LNG vanaf 1 januari de EU uit, midden in de winter</title>
+      <link>https://www.energyconnects.com/news/gas-lng/2026/december/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter/</link>
+      <guid isPermaLink="false">https://www.energyconnects.com/news/gas-lng/2026/december/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter/</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Energie</category>
+      <description>Op 1 januari gaat het volledige EU-verbod op Russisch LNG in, ook voor langlopende contracten. Rusland is de op één na grootste LNG-leverancier van Europa en de gasopslag staat voor de tijd van het jaar historisch laag, waardoor Europese kopers fors moeten concurreren om vervangende ladingen. (Bron: Energy Connects (Bloomberg))</description>
+    </item>
+    <item>
+      <title>Laatste €12,7 miljard SAFE-defensieleningen verdeeld</title>
+      <link>https://defence-industry-space.ec.europa.eu/commission-announces-tentative-allocation-remaining-eur127-billion-under-safe-2026-12-17_en</link>
+      <guid isPermaLink="false">https://defence-industry-space.ec.europa.eu/commission-announces-tentative-allocation-remaining-eur127-billion-under-safe-2026-12-17_en</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Defensie</category>
+      <description>De Commissie verdeelde voorlopig het resterende SAFE-geld over tien lidstaten, waaronder Denemarken, Tsjechië en Roemenië. Daarmee krijgen 21 van de 27 lidstaten samen €141 miljard aan goedkope leningen voor defensie-aankopen. Slowakije ontving dezelfde dag een eerste betaling van €347,5 miljoen. (Bron: Europese Commissie)</description>
+    </item>
     <item>
       <title>Europese Raad: steun aan Oekraïne en meer defensiesamenwerking</title>
       <link>https://www.ir-ia.com/news/eu-leaders-back-ukraine-and-sign-landmark-trade-deal-with-india-at-brussels-summit/</link>
@@ -30,6 +46,22 @@
       <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
       <category>Digitaal &amp; AI</category>
       <description>Volgens de Eurobarometer bij het Digital Decade-rapport 2026 wil 82% van de EU-burgers minder afhankelijkheid van buitenlandse digitale technologie, en zou 58% zelfs tegen een hogere prijs naar een Europese aanbieder overstappen. (Bron: Cooley)</description>
+    </item>
+    <item>
+      <title>EDRi: Europese cloud- en AI-wet levert geen echte soevereiniteit</title>
+      <link>https://edri.org/our-work/a-risky-bet-on-ai-why-cada-wont-deliver-digital-sovereignty-and-what-will/</link>
+      <guid isPermaLink="false">https://edri.org/our-work/a-risky-bet-on-ai-why-cada-wont-deliver-digital-sovereignty-and-what-will/</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Digitaal &amp; AI</category>
+      <description>Digitale-rechtenkoepel EDRi waarschuwt dat de Cloud and AI Development Act, met zijn focus op meer datacenters en snelle vergunningen, de afhankelijkheid van grote techbedrijven kan vergroten. Volgens EDRi draait soevereiniteit om controle over technologie, bijvoorbeeld via open source, niet om waar een leverancier gevestigd is. (Bron: EDRi)</description>
+    </item>
+    <item>
+      <title>Kabinet wil eenzijdige afhankelijkheid van Microsoft afbouwen</title>
+      <link>https://www.dutchitchannel.nl/news/767789/kabinet-wil-af-van-eenzijdige-microsoft-afhankelijkheid</link>
+      <guid isPermaLink="false">https://www.dutchitchannel.nl/news/767789/kabinet-wil-af-van-eenzijdige-microsoft-afhankelijkheid</guid>
+      <pubDate>Mon, 14 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Digitaal &amp; AI</category>
+      <description>In een Kamerbrief schrijft het kabinet, mede namens de staatssecretaris voor Digitale Economie en Soevereiniteit, hoe het de afhankelijkheid van Microsoft binnen de overheid wil verkleinen. Het gaat onder meer in op stresstesten voor uitval of afsluiting van diensten. (Bron: Dutch IT Channel)</description>
     </item>
     <item>
       <title>Franse Industrial Accelerator Act loopt vast</title>
