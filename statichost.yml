@@ -1,0 +1,5 @@
+# Configuratie voor statichost.eu (Europese hosting).
+# De site heeft geen bouwstap: de bestanden in de hoofdmap worden direct getoond.
+image: alpine:latest
+command: "true"
+public: .
