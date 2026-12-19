@@ -4,9 +4,25 @@
     <title>Europese soevereiniteit nieuws</title>
     <link>https://europesesoevereiniteit.eu/</link>
     <atom:link href="https://europesesoevereiniteit.eu/feed.xml" rel="self" type="application/rss+xml"/>
-    <description>De afgelopen twee weken kwamen er akkoorden over de digitale euro en militaire mobiliteit, vielen AWS en Azure onder de Digital Markets Act en stelde de Commissie het DiversifyEU-pakket voor. Inmiddels is al het SAFE-defensiegeld verdeeld en gaat op 1 januari het verbod op Russisch LNG in, terwijl de EU-begroting 2028–2034 naar januari schuift en er kritiek blijft op de Europese cloud- en AI-wet.</description>
+    <description>De afgelopen twee weken kwamen er akkoorden over de digitale euro en militaire mobiliteit, vielen AWS en Azure onder de Digital Markets Act en stelde de Commissie het DiversifyEU-pakket voor. Inmiddels is al het SAFE-defensiegeld verdeeld, kreeg TikTok een recordboete onder de DSA en gaat op 1 januari het verbod op Russisch LNG in, terwijl de EU-begroting 2028–2034 naar januari schuift.</description>
     <language>nl</language>
-    <lastBuildDate>Fri, 18 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Evaluatie EDIRPA: samen inkopen maakt defensie weerbaarder</title>
+      <link>https://defence-industry-space.ec.europa.eu/commission-report-confirms-common-procurement-key-strengthening-defence-readiness-2026-12-18_en</link>
+      <guid isPermaLink="false">https://defence-industry-space.ec.europa.eu/commission-report-confirms-common-procurement-key-strengthening-defence-readiness-2026-12-18_en</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Defensie</category>
+      <description>De Commissie publiceerde de evaluatie van EDIRPA, de regeling die gezamenlijke defensie-aankopen door lidstaten beloont. Volgens het rapport gaven gebundelde orders fabrikanten meer zekerheid om productie op peil te houden of uit te breiden en verbeterde de leveringszekerheid; EDIP en SAFE moeten die aanpak voortzetten. (Bron: Europese Commissie)</description>
+    </item>
+    <item>
+      <title>Lidstaten oneens over nieuwe regels voor gasopslag</title>
+      <link>https://euperspectives.eu/2026/12/eu-energy-security-framework-gas-storage/</link>
+      <guid isPermaLink="false">https://euperspectives.eu/2026/12/eu-energy-security-framework-gas-storage/</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Energie</category>
+      <description>Over het voorstel om de Europese verplichting tot 90 procent gevulde gasopslag te laten vervallen lopen de meningen uiteen. Oostenrijk wil meer vrijheid, Duitsland juist bindende nationale opslagplichten met sancties. Het Litouwse voorzitterschap wil vóór juli 2027 een akkoord. (Bron: EU Perspectives)</description>
+    </item>
     <item>
       <title>Russisch LNG vanaf 1 januari de EU uit, midden in de winter</title>
       <link>https://www.energyconnects.com/news/gas-lng/2026/december/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter/</link>
@@ -14,6 +30,14 @@
       <pubDate>Fri, 18 Dec 2026 06:00:00 GMT</pubDate>
       <category>Energie</category>
       <description>Op 1 januari gaat het volledige EU-verbod op Russisch LNG in, ook voor langlopende contracten. Rusland is de op één na grootste LNG-leverancier van Europa en de gasopslag staat voor de tijd van het jaar historisch laag, waardoor Europese kopers fors moeten concurreren om vervangende ladingen. (Bron: Energy Connects (Bloomberg))</description>
+    </item>
+    <item>
+      <title>Recordboete van €1,91 miljard voor TikTok onder de DSA</title>
+      <link>https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act</link>
+      <guid isPermaLink="false">https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Digitaal &amp; AI</category>
+      <description>De Commissie beboette TikTok met €1,91 miljard omdat het platform de schade van zijn verslavende ontwerp voor gebruikers, vooral minderjarigen, onvoldoende had beoordeeld en beperkt. TikTok moet eind mei 2027 een plan indienen om onder meer oneindig scrollen aan te passen en gaat in beroep. Het is de hoogste boete onder de Digital Services Act tot nu toe. (Bron: Europese Commissie)</description>
     </item>
     <item>
       <title>Laatste €12,7 miljard SAFE-defensieleningen verdeeld</title>
@@ -40,12 +64,28 @@
       <description>De onderhandelingen over de begroting 2028–2034, waarin ook geld voor defensie en technologie zit, zijn uitgesteld tot januari 2027, mede door de politieke situatie in Spanje. (Bron: Rio Times)</description>
     </item>
     <item>
+      <title>Sopra Steria en OVHcloud bieden soevereine cloud in Nederland aan</title>
+      <link>https://www.techzine.nl/nieuws/infrastructure/585108/sopra-steria-brengt-soevereine-cloud-van-ovhcloud-naar-nederland/</link>
+      <guid isPermaLink="false">https://www.techzine.nl/nieuws/infrastructure/585108/sopra-steria-brengt-soevereine-cloud-van-ovhcloud-naar-nederland/</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Digitaal &amp; AI</category>
+      <description>Sopra Steria breidt zijn samenwerking met de Franse cloudaanbieder OVHcloud uit naar Nederland. Organisaties kunnen hun publieke cloud zo aanvullen met Europese en on-premises infrastructuur. (Bron: Techzine)</description>
+    </item>
+    <item>
       <title>Ruime meerderheid Europeanen wil minder afhankelijk zijn van niet-Europese tech</title>
       <link>https://www.cooley.com/news/insight/2026/2026-12-16-europes-ai-sovereignty-push-what-us-technology-companies-need-to-know</link>
       <guid isPermaLink="false">https://www.cooley.com/news/insight/2026/2026-12-16-europes-ai-sovereignty-push-what-us-technology-companies-need-to-know</guid>
       <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
       <category>Digitaal &amp; AI</category>
       <description>Volgens de Eurobarometer bij het Digital Decade-rapport 2026 wil 82% van de EU-burgers minder afhankelijkheid van buitenlandse digitale technologie, en zou 58% zelfs tegen een hogere prijs naar een Europese aanbieder overstappen. (Bron: Cooley)</description>
+    </item>
+    <item>
+      <title>Gascoördinatiegroep: EU voorbereid op winter ondanks lage opslag</title>
+      <link>https://www.spglobal.com/energy/en/news-research/latest-news/natural-gas/121526-eu-prepared-for-winter-gas-needs-expert-group</link>
+      <guid isPermaLink="false">https://www.spglobal.com/energy/en/news-research/latest-news/natural-gas/121526-eu-prepared-for-winter-gas-needs-expert-group</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Energie</category>
+      <description>Deskundigen van lidstaten en Commissie concludeerden dat de EU deze winter geen gastekort dreigt, ondanks historisch lage opslagniveaus. Zij wijzen op de ruime capaciteit om extra LNG in te voeren. (Bron: S&amp;P Global)</description>
     </item>
     <item>
       <title>EDRi: Europese cloud- en AI-wet levert geen echte soevereiniteit</title>
