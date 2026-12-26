@@ -4,9 +4,25 @@
     <title>Europese soevereiniteit nieuws</title>
     <link>https://europesesoevereiniteit.eu/</link>
     <atom:link href="https://europesesoevereiniteit.eu/feed.xml" rel="self" type="application/rss+xml"/>
-    <description>De afgelopen twee weken kwamen er akkoorden over de digitale euro en militaire mobiliteit, vielen AWS en Azure onder de Digital Markets Act en stelde de Commissie het DiversifyEU-pakket voor. Bijna al het SAFE-geld is verdeeld en Oekraïne kreeg de laatste Europese defensiesteun voor 2026, terwijl Europa de Amerikaanse voorwaarden voor veiligheidsgaranties afwijst. Trump wil de Match Act tekenen en China dreigt met beperkingen op zeldzame aarden; Finland schoot een indringende drone neer en op 1 januari gaat het verbod op Russisch LNG in.</description>
+    <description>De afgelopen twee weken kwamen er akkoorden over de digitale euro en militaire mobiliteit, vielen AWS en Azure onder de Digital Markets Act en stelde de Commissie het DiversifyEU-pakket voor. Bijna al het SAFE-geld is verdeeld, terwijl de Amerikaanse Match Act en Chinese dreigingen met zeldzame aarden Europa klem zetten tussen twee grootmachten. Rond kerst bieden de VS volop LNG aan voor het Russische gas dat op 1 januari wegvalt, drukken ze op België om F-35's te kopen en gaat het Duitse Aleph Alpha op in het Canadese Cohere.</description>
     <language>nl</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:47:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:15:00 GMT</lastBuildDate>
+    <item>
+      <title>VS willen gat van Russisch LNG vullen met $45 miljard aan gas via Zeebrugge</title>
+      <link>https://gcaptain.com/us-plans-45-billion-lng-sales-to-europe-over-13-years-report-says/</link>
+      <guid isPermaLink="false">https://gcaptain.com/us-plans-45-billion-lng-sales-to-europe-over-13-years-report-says/</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Energie</category>
+      <description>De Amerikaanse ambassadeur in België verwacht dat de VS de komende dertien jaar voor zo'n $45 miljard aan vloeibaar gas naar Europa verschepen, nu het EU-verbod op Russisch LNG ingaat. Washington wil ook de rol van het Russische Novatek bij de terminal in Zeebrugge overnemen; critici wijzen op een nieuwe afhankelijkheid. (Bron: gCaptain (Bloomberg))</description>
+    </item>
+    <item>
+      <title>Europese leiders vragen doorlopend bestand in Oekraïne tot 8 januari</title>
+      <link>https://consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom</link>
+      <guid isPermaLink="false">https://consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Politiek</category>
+      <description>De voorzitters van de Europese Raad en de Commissie en de leiders van Frankrijk, Duitsland, Italië, Polen en het VK verwelkomen de kerstbestanden die Trump aankondigde. Ze willen één ononderbroken staakt-het-vuren op land, in de lucht en op zee van 24 december tot 8 januari, met de mogelijkheid tot verlenging. (Bron: Raad van de EU)</description>
+    </item>
     <item>
       <title>Trump gaat chipwet met Match Act tekenen; VS en China verlengen handelsbestand</title>
       <link>https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china</link>
@@ -14,6 +30,30 @@
       <pubDate>Thu, 24 Dec 2026 06:00:00 GMT</pubDate>
       <category>Economie</category>
       <description>President Trump zegt de door het Congres unaniem aangenomen exportwet te zullen ondertekenen, inclusief de Match Act die bondgenoten als Nederland dwingt hun regels voor chipmachines aan te scherpen. Tegelijk verlengen Washington en Peking hun handelsbestand tot 10 juli 2027, maar China dreigt met krachtige tegenmaatregelen als de wet ingaat. (Bron: PBS NewsHour (AP))</description>
+    </item>
+    <item>
+      <title>Duitse AI-maker Aleph Alpha gaat op in het Canadese Cohere</title>
+      <link>https://www.itpro.com/it-infrastructure/cloud-platforms/cohere-and-aleph-alpha-complete-merger-target-transatlantic-sovereignty-gains</link>
+      <guid isPermaLink="false">https://www.itpro.com/it-infrastructure/cloud-platforms/cohere-and-aleph-alpha-complete-merger-target-transatlantic-sovereignty-gains</guid>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Digitaal &amp; AI</category>
+      <description>De fusie van Cohere met Aleph Alpha, ooit een Europees boegbeeld van soevereine AI, is na goedkeuring door toezichthouders afgerond. Het bedrijf gaat verder onder de naam Cohere met hoofdkantoren in Toronto en Berlijn; Heidelberg blijft een onderzoekscentrum. (Bron: ITPro)</description>
+    </item>
+    <item>
+      <title>Eurobarometer: zeven op de tien Europeanen zien EU als stabiele factor</title>
+      <link>https://euronews.com/2026/12/23/europeans-see-the-eu-as-place-of-stability-in-troubled-world-eurobarometer-survey-finds</link>
+      <guid isPermaLink="false">https://euronews.com/2026/12/23/europeans-see-the-eu-as-place-of-stability-in-troubled-world-eurobarometer-survey-finds</guid>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Politiek</category>
+      <description>Uit de najaarspeiling blijkt dat ruim 70 procent van de Europeanen de EU ziet als een plek van stabiliteit in een onrustige wereld. Bijna negen op de tien willen meer eenheid tussen de lidstaten, terwijl de kosten van levensonderhoud de grootste zorg blijven. (Bron: Euronews)</description>
+    </item>
+    <item>
+      <title>Kos wil harde waarborgen tegen 'Trojaanse paarden' bij uitbreiding</title>
+      <link>https://euronews.com/2026/12/23/eu-must-prevent-trojan-horses-from-harming-the-bloc-enlargement-chief-tells-euronews</link>
+      <guid isPermaLink="false">https://euronews.com/2026/12/23/eu-must-prevent-trojan-horses-from-harming-the-bloc-enlargement-chief-tells-euronews</guid>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Politiek</category>
+      <description>Eurocommissaris Marta Kos zegt dat nieuwe lidstaten na toetreding langdurig aan extra waarborgen moeten voldoen, zodat de EU niet van binnenuit kan worden verlamd. Ze erkent dat dit niet eerlijk voelt, maar noemt het nodig; kortere routes voor Oekraïne of Moldavië komen er niet. (Bron: Euronews)</description>
     </item>
     <item>
       <title>China overweegt exportverbod op zeldzame aarden als antwoord op Match Act</title>
@@ -46,6 +86,14 @@
       <pubDate>Wed, 23 Dec 2026 06:00:00 GMT</pubDate>
       <category>Defensie</category>
       <description>Zweden tekende met Duitsland een intentieverklaring om de nieuwe generatie Taurus-kruisvluchtwapens samen te ontwikkelen en aan te schaffen, via het Europese inkoopbureau OCCAR. Ook Spanje is bij het programma betrokken; Duitsland wil zelf honderden exemplaren kopen. (Bron: The Defense Post)</description>
+    </item>
+    <item>
+      <title>Finland voorkwam mogelijk kabelsabotage door tanker uit schaduwvloot</title>
+      <link>https://foreignpolicy.com/2026/12/22/baltic-sea-sabotage-russia-finland-shadow-fleet/</link>
+      <guid isPermaLink="false">https://foreignpolicy.com/2026/12/22/baltic-sea-sabotage-russia-finland-shadow-fleet/</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Defensie</category>
+      <description>Na een tip van een zeeman over plannen om een anker over de bodem van de Finse Golf te slepen, liet Finland begin december een verouderde tanker scherp in de gaten houden. Daar liggen datakabels, stroomkabels en de Balticconnector-gasleiding; tot schade kwam het niet. (Bron: Foreign Policy)</description>
     </item>
     <item>
       <title>Europees Parlement: Match Act overschrijdt rode lijn; ASML vreest chiptekorten</title>
@@ -86,6 +134,14 @@
       <pubDate>Tue, 22 Dec 2026 06:00:00 GMT</pubDate>
       <category>Defensie</category>
       <description>Het Duitse inkoopbureau plaatste bij KNDS Deutschland een vervolgorder binnen het bestaande raamcontract, nadat de begrotingscommissie van de Bondsdag had ingestemd. De Bundeswehr heeft nu 198 tanks van dit type besteld. (Bron: Defence Industry Europe)</description>
+    </item>
+    <item>
+      <title>VS zetten België onder druk om extra F-35's toch te kopen</title>
+      <link>https://kyivindependent.com/us-ambassador-links-belgiums-f-35-purchase-to-its-ability-to-arm-ukraine/</link>
+      <guid isPermaLink="false">https://kyivindependent.com/us-ambassador-links-belgiums-f-35-purchase-to-its-ability-to-arm-ukraine/</guid>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Defensie</category>
+      <description>De Amerikaanse ambassadeur drong er in een brief op aan dat de Belgische regering in lopende zaken de aankoop van elf extra F-35's goedkeurt, en koppelde dat aan de overdracht van F-16's aan Oekraïne. Minister van Buitenlandse Zaken Prévot antwoordde dat België in volle soevereiniteit zelf beslist; de aankoop is uitgesteld. (Bron: Kyiv Independent)</description>
     </item>
     <item>
       <title>Eerste EDIP-subsidies voor gezamenlijke wapenaankopen toegekend</title>
@@ -430,14 +486,6 @@
       <pubDate>Wed, 02 Dec 2026 06:00:00 GMT</pubDate>
       <category>Digitaal &amp; AI</category>
       <description>Het jaarlijkse rapport over open source in Europa waarschuwt dat Europa veel open source gebruikt, maar weinig invloed heeft op het beheer ervan. (Bron: TechNewsReel)</description>
-    </item>
-    <item>
-      <title>Estland sluit grens met Rusland na verijdelde brandstichting</title>
-      <link>https://www.riotimesonline.com/europe-intelligence-brief-wednesday-december-2-2026/</link>
-      <guid isPermaLink="false">https://www.riotimesonline.com/europe-intelligence-brief-wednesday-december-2-2026/</guid>
-      <pubDate>Tue, 01 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Defensie</category>
-      <description>Tallinn sloot de grensovergangen nadat een poging tot brandstichting bij dronemaker Threod Systems was verijdeld. Moskou ontkent betrokkenheid. (Bron: Rio Times)</description>
     </item>
   </channel>
 </rss>
