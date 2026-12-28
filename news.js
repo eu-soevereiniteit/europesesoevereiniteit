@@ -1,8 +1,24 @@
 window.NEWS = {
-  "updated": "2026-12-27T07:00:00+01:00",
-  "headline": "Finland: neergehaald object was vermoedelijk Russische kruisraket, een dag later volgt nieuwe luchtruimschending",
-  "summary": "De afgelopen twee weken kwamen er akkoorden over de digitale euro en militaire mobiliteit, vielen AWS en Azure onder de Digital Markets Act en stelde de Commissie het DiversifyEU-pakket voor. De Amerikaanse Match Act en Chinese dreigingen met zeldzame aarden zetten Europa klem tussen twee grootmachten, terwijl op 1 januari het Russische LNG wegvalt. Rond kerst groeit de spanning aan de oostflank: Finland haalde vermoedelijk een Russische kruisraket neer en meldt een nieuwe luchtruimschending, en Rusland hervatte na een kort bestand de aanvallen op Kyiv.",
+  "updated": "2026-12-28T07:00:00+01:00",
+  "headline": "Drie Russische schendingen van NAVO-luchtruim in vier dagen: na twee incidenten boven Finland stort in Polen een drone neer",
+  "summary": "De afgelopen twee weken verlengde de EU de sancties tegen Rusland, kreeg TikTok een recordboete onder de DSA en werden de laatste SAFE-defensieleningen verdeeld. De Amerikaanse Match Act en Chinese dreigingen met een exportverbod op zeldzame aarden zetten Europa klem tussen twee grootmachten, terwijl op 1 januari het Russische LNG wegvalt bij een laag gevulde gasopslag. Rond kerst nam de spanning aan de oostflank toe: Finland haalde vermoedelijk een Russische kruisraket neer, meldde daarna een nieuwe luchtruimschending en in Polen stortte een Russische drone neer.",
   "items": [
+    {
+      "date": "2026-12-26",
+      "cat": "Defensie",
+      "title": "Russische drone stort neer in Oost-Polen",
+      "summary": "Een Russische drone drong zaterdagavond het Poolse luchtruim binnen, vloog zo'n 20 kilometer door en stortte neer in een veld ten zuiden van Hrubieszów, ver van bebouwing. Volgens defensieminister Kosiniak-Kamysz was de koers waarschijnlijk verstoord door Oekraïense elektronische oorlogsvoering. Het is de derde vermoedelijk Russische schending van NAVO-luchtruim in vier dagen, na de kruisraket en het transportvliegtuig boven Finland.",
+      "source": "Reuters / U.S. News",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-26/poland-says-russian-drone-crashed-on-its-territory"
+    },
+    {
+      "date": "2026-12-26",
+      "cat": "Energie",
+      "title": "Laatste Russische LNG-tankers haasten zich naar Europa voor het verbod",
+      "summary": "Twee tankers uit de Arctische Yamal-fabriek zijn waarschijnlijk de laatste die nog vóór 1 januari een Europese haven bereiken, blijkt uit scheepsdata. Daarna geldt het EU-verbod ook voor oude langetermijncontracten, terwijl de gasopslag in de EU voor de tijd van het jaar ongewoon laag staat.",
+      "source": "SBS News",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008910728"
+    },
     {
       "date": "2026-12-26",
       "cat": "Defensie",
@@ -18,6 +34,14 @@ window.NEWS = {
       "summary": "Na afloop van het bestand van twee dagen rond kerst voerde Rusland opnieuw aanvallen uit op Kyiv, ook met ballistische raketten. Volgens de Oekraïense autoriteiten viel er één dode en raakten meer dan tien mensen gewond. Europese leiders hadden gevraagd om een doorlopend staakt-het-vuren tot 8 januari.",
       "source": "CBC News",
       "url": "https://www.cbc.ca/news/world/russia-strikes-ukraine-finland-airspace-9.7474971"
+    },
+    {
+      "date": "2026-12-24",
+      "cat": "Digitaal & AI",
+      "title": "Google zet Gemini op door Europese partners beheerde cloud",
+      "summary": "Google biedt zijn nieuwste AI-model nu ook aan op Google Cloud Dedicated, de variant die lokale partijen zoals Thales en T-Systems onder Europees recht beheren. Critici wijzen erop dat de onderliggende technologie Amerikaans blijft; de vraag hoe soeverein zulke constructies zijn speelt ook in de discussie over de Europese cloud- en AI-wet.",
+      "source": "Techzine",
+      "url": "https://www.techzine.com/blogs/infrastructure/146819/google-sticks-a-made-with-europe-label-on-its-sovereign-strategy/"
     },
     {
       "date": "2026-12-24",
@@ -458,30 +482,6 @@ window.NEWS = {
       "summary": "Een EU-brede enquête van het Europees Parlement laat zien dat burgers, met economische zorgen op de achtergrond, willen dat de EU meer investeert in eigen strategische capaciteit.",
       "source": "Europees Parlement",
       "url": "https://www.europarl.europa.eu/news/nl"
-    },
-    {
-      "date": "2026-12-08",
-      "cat": "Digitaal & AI",
-      "title": "AWS en Azure aangewezen als poortwachter onder de DMA",
-      "summary": "Voor het eerst vallen clouddiensten onder de Digital Markets Act. Amazon en Microsoft krijgen zes maanden om aan de regels te voldoen; de Commissie wijst op hun schaal en hoge overstapkosten.",
-      "source": "The Conseil Brief",
-      "url": "https://theconseilbrief.substack.com/p/notes-from-brussels-tech-sovereignty"
-    },
-    {
-      "date": "2026-12-08",
-      "cat": "Economie",
-      "title": "19 nieuwe strategische grondstoffenprojecten buiten de EU",
-      "summary": "De Commissie koos 19 projecten in negen landen om de aanvoer van kritieke grondstoffen te spreiden. Het totaal buiten de EU komt daarmee op 32; de benodigde investering wordt geschat op €16,6 miljard.",
-      "source": "EU Reporter",
-      "url": "https://www.eureporter.co/environment/raw-materials/2026/12/09/eu-selects-19-critical-raw-materials-projects-requiring-e16-6-billion-in-investment/"
-    },
-    {
-      "date": "2026-12-08",
-      "cat": "Digitaal & AI",
-      "title": "Oproep voor soeverein open-source AI-platform",
-      "summary": "EuroHPC zoekt partijen die een Europees, open en uitwisselbaar softwareplatform bouwen voor de AI Factories. Inschrijven kan tot 6 april 2027.",
-      "source": "EuroHPC JU",
-      "url": "https://www.eurohpc-ju.europa.eu/eurohpc-ju-launches-call-develop-sovereign-open-source-ai-software-platform-europes-ai-factories-2026-12-08_en"
     }
   ]
 };
