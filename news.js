@@ -1,8 +1,40 @@
 window.NEWS = {
-  "updated": "2026-12-28T07:00:00+01:00",
-  "headline": "Drie Russische schendingen van NAVO-luchtruim in vier dagen: na twee incidenten boven Finland stort in Polen een drone neer",
-  "summary": "De afgelopen twee weken verlengde de EU de sancties tegen Rusland, kreeg TikTok een recordboete onder de DSA en werden de laatste SAFE-defensieleningen verdeeld. De Amerikaanse Match Act en Chinese dreigingen met een exportverbod op zeldzame aarden zetten Europa klem tussen twee grootmachten, terwijl op 1 januari het Russische LNG wegvalt bij een laag gevulde gasopslag. Rond kerst nam de spanning aan de oostflank toe: Finland haalde vermoedelijk een Russische kruisraket neer, meldde daarna een nieuwe luchtruimschending en in Polen stortte een Russische drone neer.",
+  "updated": "2026-12-29T07:00:00+01:00",
+  "headline": "VS bombarderen Cuba en EU twijfelt hardop aan de rechtsgrond, terwijl Poetin erkent dat een Russische raket Finland binnenvloog",
+  "summary": "De afgelopen twee weken verlengde de EU de sancties tegen Rusland, kreeg TikTok een recordboete onder de DSA en werden de laatste SAFE-defensieleningen verdeeld. De Amerikaanse Match Act en Chinese dreigingen met een exportverbod op zeldzame aarden zetten Europa klem tussen twee grootmachten, terwijl op 1 januari het Russische LNG wegvalt bij een laag gevulde gasopslag. Rond de jaarwisseling nam de spanning aan twee kanten toe: Poetin erkende de raket boven Finland, schaduwvloottankers cirkelden bij onderzeese kabels en de VS vielen Cuba aan, wat de EU tot een ongewoon kritische reactie bracht.",
   "items": [
+    {
+      "date": "2026-12-28",
+      "cat": "Politiek",
+      "title": "VS bombarderen Cuba; EU vraagt om terughoudendheid en twijfelt aan rechtsgrond",
+      "summary": "Na Amerikaanse luchtaanvallen op militaire doelen in Havana riepen Von der Leyen, Costa en Kallas op tot de-escalatie en respect voor het internationaal recht. Kallas zette vraagtekens bij de juridische basis van het geweld; ook het Nederlandse kabinet en Duitsland reageerden kritisch. Het incident legt opnieuw de spanning bloot tussen Europa en zijn belangrijkste bondgenoot.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"
+    },
+    {
+      "date": "2026-12-28",
+      "cat": "Defensie",
+      "title": "Poetin erkent dat Russische kruisraket Finland binnenvloog",
+      "summary": "Na een telefoongesprek met de Finse president Stubb bevestigde Poetin dat het boven Finland neergehaalde object een Russische Kh-101 was. Hij sprak van een technische storing; volgens Stubb probeerde Rusland de raket zelf nog tevergeefs neer te halen boven het Ladogameer.",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/europe/putin-admits-russian-missile-crossed-finland-unintentional-incident-rcna616855"
+    },
+    {
+      "date": "2026-12-28",
+      "cat": "Defensie",
+      "title": "Gesanctioneerde schaduwvloottankers dagenlang bij kabel tussen Faeröer en Groot-Brittannië",
+      "summary": "Twee door het VK gesanctioneerde Russische tankers voeren dagenlang rondjes nabij een onderzeese kabel naar de Faeröer. Het is binnen vijf dagen het tweede alarm rond onderzeese infrastructuur, na de waarschuwing over kabelsabotage in de Finse Golf. Schade is niet gemeld.",
+      "source": "Euromaidan Press",
+      "url": "https://euromaidanpress.com/2026/12/28/russian-tankers-go-nowhere-for-days-near-a-cable-to-britain-and-europe-learns-of-its-second-undersea-alarm-in-five-days/"
+    },
+    {
+      "date": "2026-12-28",
+      "cat": "Digitaal & AI",
+      "title": "Rapporteur cloudwet: soevereiniteit draait om controle over data en diensten",
+      "summary": "Europarlementariër Diego Solier, co-rapporteur voor de Cloud and AI Development Act, licht de voorgestelde vier niveaus van cloudsoevereiniteit toe. Hij gaat in op de gevolgen van de Amerikaanse CLOUD Act, overheidsinkoop en de uitbreiding van datacenters, nu het Parlement zich opmaakt voor de onderhandelingen in 2027.",
+      "source": "EU Perspectives",
+      "url": "https://euperspectives.eu/2026/12/sovereignty-means-the-capacity-to-control-the-data-and-the-services-says-eu-cloud-rapporteur/"
+    },
     {
       "date": "2026-12-26",
       "cat": "Defensie",
@@ -413,6 +445,14 @@ window.NEWS = {
     },
     {
       "date": "2026-12-15",
+      "cat": "Politiek",
+      "title": "Litouwen neemt per 1 januari EU-voorzitterschap over met defensie als eerste prioriteit",
+      "summary": "Onder het motto 'Union in Action, Action in Union' leidt Litouwen van januari tot juli 2027 de Raad van de EU. Bovenaan staan afschrikking en defensiegereedheid aan de oostflank, gevolgd door het volledig uitfaseren van Russische energie, concurrentievermogen en uitbreiding.",
+      "source": "EUROMIL",
+      "url": "https://euromil.org/from-ireland-to-lithuania-what-to-expect-from-the-lithuanian-presidency-of-the-eu-council/"
+    },
+    {
+      "date": "2026-12-15",
       "cat": "Energie",
       "title": "Gascoördinatiegroep: EU voorbereid op winter ondanks lage opslag",
       "summary": "Deskundigen van lidstaten en Commissie concludeerden dat de EU deze winter geen gastekort dreigt, ondanks historisch lage opslagniveaus. Zij wijzen op de ruime capaciteit om extra LNG in te voeren.",
@@ -442,46 +482,6 @@ window.NEWS = {
       "summary": "Het Franse voorstel om subsidies en overheidsopdrachten in strategische sectoren voor te behouden aan Europese bedrijven kwam deze week niet verder in Brussel.",
       "source": "AI Podium",
       "url": "https://ai-podium.com/eu-ai-sovereignty-top-10-13-december-2026/"
-    },
-    {
-      "date": "2026-12-10",
-      "cat": "Geld & betalen",
-      "title": "Akkoord over de digitale euro",
-      "summary": "Parlement en Raad werden het eens over de wettelijke basis voor de digitale euro: publiek digitaal geld van de ECB, online en offline te gebruiken, gratis voor basisdiensten en met een limiet per persoon. Doel is minder afhankelijkheid van niet-Europese betaalbedrijven.",
-      "source": "Europees Parlement",
-      "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability"
-    },
-    {
-      "date": "2026-12-10",
-      "cat": "Defensie",
-      "title": "Akkoord over ‘militair Schengen’",
-      "summary": "Onderhandelaars van Parlement en Raad spraken een systeem af om troepen en materieel snel door de EU te verplaatsen, met vergunningen en douane in één digitaal EU-systeem. Formele goedkeuring volgt nog.",
-      "source": "Europees Parlement",
-      "url": "https://www.europarl.europa.eu/news/nl"
-    },
-    {
-      "date": "2026-12-10",
-      "cat": "Digitaal & AI",
-      "title": "Deadline grote AI-gigafabrieken op 30 december",
-      "summary": "De inschrijving voor de drie grootste Europese AI-gigafabrieken sluit eind december, die voor middelgrote locaties op 4 februari 2027. Winnaars worden begin 2027 verwacht.",
-      "source": "Natively",
-      "url": "https://heynatively.com/blog/eu-ai-gigafactories-explained"
-    },
-    {
-      "date": "2026-12-09",
-      "cat": "Economie",
-      "title": "DiversifyEU: nieuw instrument tegen eenzijdige afhankelijkheid",
-      "summary": "De Commissie stelde een pakket voor waarmee ze kan ingrijpen als één land minstens de helft van de import van een product levert, met onder meer heffingen en quota. Het nieuwe ReadyEU moet snel reageren op economische druk van buiten.",
-      "source": "Europese Commissie",
-      "url": "https://europa.eu/newsroom/ecpc-failover/pdf/ip-26-2720_en.pdf"
-    },
-    {
-      "date": "2026-12-09",
-      "cat": "Politiek",
-      "title": "Burgers willen meer EU-investering in strategische autonomie",
-      "summary": "Een EU-brede enquête van het Europees Parlement laat zien dat burgers, met economische zorgen op de achtergrond, willen dat de EU meer investeert in eigen strategische capaciteit.",
-      "source": "Europees Parlement",
-      "url": "https://www.europarl.europa.eu/news/nl"
     }
   ]
 };
