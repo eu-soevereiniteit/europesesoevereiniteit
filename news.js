@@ -1,8 +1,56 @@
 window.NEWS = {
-  "updated": "2026-12-29T07:00:00+01:00",
-  "headline": "VS bombarderen Cuba en EU twijfelt hardop aan de rechtsgrond, terwijl Poetin erkent dat een Russische raket Finland binnenvloog",
-  "summary": "De afgelopen twee weken verlengde de EU de sancties tegen Rusland, kreeg TikTok een recordboete onder de DSA en werden de laatste SAFE-defensieleningen verdeeld. De Amerikaanse Match Act en Chinese dreigingen met een exportverbod op zeldzame aarden zetten Europa klem tussen twee grootmachten, terwijl op 1 januari het Russische LNG wegvalt bij een laag gevulde gasopslag. Rond de jaarwisseling nam de spanning aan twee kanten toe: Poetin erkende de raket boven Finland, schaduwvloottankers cirkelden bij onderzeese kabels en de VS vielen Cuba aan, wat de EU tot een ongewoon kritische reactie bracht.",
+  "updated": "2026-12-30T07:00:00+01:00",
+  "headline": "Match Act gaat op 1 januari in zonder Trumps handtekening; diezelfde dag valt Russisch LNG weg bij de laagste gasvoorraad in vijf jaar",
+  "summary": "De afgelopen twee weken verlengde de EU de sancties tegen Rusland, kreeg TikTok een recordboete onder de DSA en werden de laatste SAFE-defensieleningen verdeeld. De Amerikaanse Match Act wordt op 1 januari wet zonder dat Trump tekent, terwijl China dreigt met maatregelen rond zeldzame aarden en Europa klem zit tussen beide grootmachten; dezelfde dag valt het Russische LNG weg bij een gasopslag die nauwelijks halfvol is. Rond de jaarwisseling testten Russische raketten en drones het oostelijke luchtruim, en de Amerikaanse aanval op Cuba bracht de EU tot kritiek, al bleek de eenheid broos toen Slowakije een gezamenlijke verklaring blokkeerde en Fico bij Poetin op bezoek ging.",
   "items": [
+    {
+      "date": "2026-12-29",
+      "cat": "Politiek",
+      "title": "Slowakije blokkeert eensgezinde EU-verklaring over Cuba; 26 lidstaten roepen op tot terughoudendheid",
+      "summary": "Na lang onderhandelen kwam een verklaring van Kallas namens 26 lidstaten, die zich zorgen maken over de Amerikaanse militaire actie tegen Cuba en oproepen tot de-escalatie. Premier Fico hield een akkoord van alle 27 de hele maandag tegen; volgens Bratislava was de tekst te zwak omdat de VS niet expliciet worden genoemd.",
+      "source": "Euronews",
+      "url": "https://euronews.com/2026/12/29/slovakia-blocks-eu27-statement-calling-for-restraint-in-cuba"
+    },
+    {
+      "date": "2026-12-29",
+      "cat": "Defensie",
+      "title": "Finland koopt anti-droneradar van €80 miljoen bij Nederlandse Robin Radar",
+      "summary": "Defensieminister Häkkänen gaf groen licht voor de aankoop van een radarsysteem tegen drones van het Nederlandse Robin Radar Systems. Het besluit volgt kort na de Russische kruisraket die het Finse luchtruim binnenvloog en past in een breder pakket om de luchtverdediging te versterken.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/29/finland-to-buy-80mn-anti-drone-radar-after-russian-missile-strays-across-border"
+    },
+    {
+      "date": "2026-12-29",
+      "cat": "Economie",
+      "title": "China herhaalt dreiging met tegenmaatregelen tegen Amerikaanse chipwet",
+      "summary": "Peking zegt opnieuw krachtig te zullen reageren als de Amerikaanse exportwet wordt uitgevoerd. Beperkingen op zeldzame aarden gelden als het meest waarschijnlijke middel; de Chinese opschorting van eerdere exportcontroles loopt op 10 januari af, wat ook Europese chip- en defensiebedrijven raakt.",
+      "source": "Seoul Economic Daily",
+      "url": "https://en.sedaily.com/world/2026/12/30/china-weighs-rare-earths-robots-law-to-counter-us-chip-act"
+    },
+    {
+      "date": "2026-12-28",
+      "cat": "Economie",
+      "title": "Trump tekent ASML-wet niet, maar laat hem wel ingaan",
+      "summary": "De Amerikaanse president noemt het exportpakket met de Match Act schadelijk, maar legt er geen veto op. Daardoor wordt de wet op 1 januari van kracht en moeten Nederland en Japan hun regels voor chipmachines naar China aanscherpen. Het kabinet probeerde dat via diplomatieke weg tevergeefs te voorkomen.",
+      "source": "NOS",
+      "url": "https://nos.nl/artikel/2645564-trump-weigert-plots-wet-te-ondertekenen-die-asml-kan-raken-maar-houdt-die-niet-tegen"
+    },
+    {
+      "date": "2026-12-28",
+      "cat": "Politiek",
+      "title": "Fico bekritiseert EU-sancties tijdens bezoek aan Poetin",
+      "summary": "De Slowaakse premier zei in het Kremlin dat de EU en Rusland elkaar nodig hebben en dat hij de Europese sancties onjuist vindt. Slowakije vecht het EU-besluit om Russisch gas tegen eind 2027 uit te faseren aan bij de rechter en voerde dit jaar juist meer Russisch gas in.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow"
+    },
+    {
+      "date": "2026-12-28",
+      "cat": "Energie",
+      "title": "Russisch LNG-verbod gaat in bij laagste gasvoorraad in vijf jaar",
+      "summary": "De Europese gasopslag is iets meer dan halfvol, het laagste niveau voor de tijd van het jaar sinds 2021; Duitsland zit rond 45 procent. De gasprijs ligt bijna 130 procent hoger dan een jaar geleden en het wegvallen van Russisch LNG maakt Europa afhankelijker van Amerikaanse leveringen.",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html"
+    },
     {
       "date": "2026-12-28",
       "cat": "Politiek",
@@ -66,6 +114,14 @@ window.NEWS = {
       "summary": "Na afloop van het bestand van twee dagen rond kerst voerde Rusland opnieuw aanvallen uit op Kyiv, ook met ballistische raketten. Volgens de Oekraïense autoriteiten viel er één dode en raakten meer dan tien mensen gewond. Europese leiders hadden gevraagd om een doorlopend staakt-het-vuren tot 8 januari.",
       "source": "CBC News",
       "url": "https://www.cbc.ca/news/world/russia-strikes-ukraine-finland-airspace-9.7474971"
+    },
+    {
+      "date": "2026-12-24",
+      "cat": "Defensie",
+      "title": "België tekent overdracht van tien F-16's aan Oekraïne",
+      "summary": "Defensieminister Francken ondertekende de overdracht van tien F-16's, waarvan zes vliegklaar en vier voor reserveonderdelen. Omdat het Amerikaanse toestellen zijn, was eerst toestemming van Washington nodig; de VS keurden in totaal twaalf toestellen goed, de laatste twee volgen in 2027.",
+      "source": "Anadolu Agency",
+      "url": "https://www.anews.com.tr/world/2026/12/24/belgium-confirms-agreement-to-transfer-10-f-16-fighter-jets-to-ukraine"
     },
     {
       "date": "2026-12-24",
@@ -426,62 +482,6 @@ window.NEWS = {
       "summary": "Na bijna twintig jaar onderhandelen ondertekenden de EU en India in Brussel een vrijhandelsakkoord voor een markt van twee miljard mensen. Brussel ziet het als onderdeel van de strategie om handelsrelaties te spreiden; het Europees Parlement moet nog instemmen.",
       "source": "Euronews",
       "url": "https://www.euronews.com/my-europe/2026/12/16/eu-and-india-sign-landmark-trade-deal-creating-a-market-of-2-billion-people"
-    },
-    {
-      "date": "2026-12-16",
-      "cat": "Digitaal & AI",
-      "title": "Sopra Steria en OVHcloud bieden soevereine cloud in Nederland aan",
-      "summary": "Sopra Steria breidt zijn samenwerking met de Franse cloudaanbieder OVHcloud uit naar Nederland. Organisaties kunnen hun publieke cloud zo aanvullen met Europese en on-premises infrastructuur.",
-      "source": "Techzine",
-      "url": "https://www.techzine.nl/nieuws/infrastructure/585108/sopra-steria-brengt-soevereine-cloud-van-ovhcloud-naar-nederland/"
-    },
-    {
-      "date": "2026-12-16",
-      "cat": "Digitaal & AI",
-      "title": "Ruime meerderheid Europeanen wil minder afhankelijk zijn van niet-Europese tech",
-      "summary": "Volgens de Eurobarometer bij het Digital Decade-rapport 2026 wil 82% van de EU-burgers minder afhankelijkheid van buitenlandse digitale technologie, en zou 58% zelfs tegen een hogere prijs naar een Europese aanbieder overstappen.",
-      "source": "Cooley",
-      "url": "https://www.cooley.com/news/insight/2026/2026-12-16-europes-ai-sovereignty-push-what-us-technology-companies-need-to-know"
-    },
-    {
-      "date": "2026-12-15",
-      "cat": "Politiek",
-      "title": "Litouwen neemt per 1 januari EU-voorzitterschap over met defensie als eerste prioriteit",
-      "summary": "Onder het motto 'Union in Action, Action in Union' leidt Litouwen van januari tot juli 2027 de Raad van de EU. Bovenaan staan afschrikking en defensiegereedheid aan de oostflank, gevolgd door het volledig uitfaseren van Russische energie, concurrentievermogen en uitbreiding.",
-      "source": "EUROMIL",
-      "url": "https://euromil.org/from-ireland-to-lithuania-what-to-expect-from-the-lithuanian-presidency-of-the-eu-council/"
-    },
-    {
-      "date": "2026-12-15",
-      "cat": "Energie",
-      "title": "Gascoördinatiegroep: EU voorbereid op winter ondanks lage opslag",
-      "summary": "Deskundigen van lidstaten en Commissie concludeerden dat de EU deze winter geen gastekort dreigt, ondanks historisch lage opslagniveaus. Zij wijzen op de ruime capaciteit om extra LNG in te voeren.",
-      "source": "S&P Global",
-      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/natural-gas/121526-eu-prepared-for-winter-gas-needs-expert-group"
-    },
-    {
-      "date": "2026-12-15",
-      "cat": "Digitaal & AI",
-      "title": "EDRi: Europese cloud- en AI-wet levert geen echte soevereiniteit",
-      "summary": "Digitale-rechtenkoepel EDRi waarschuwt dat de Cloud and AI Development Act, met zijn focus op meer datacenters en snelle vergunningen, de afhankelijkheid van grote techbedrijven kan vergroten. Volgens EDRi draait soevereiniteit om controle over technologie, bijvoorbeeld via open source, niet om waar een leverancier gevestigd is.",
-      "source": "EDRi",
-      "url": "https://edri.org/our-work/a-risky-bet-on-ai-why-cada-wont-deliver-digital-sovereignty-and-what-will/"
-    },
-    {
-      "date": "2026-12-14",
-      "cat": "Digitaal & AI",
-      "title": "Kabinet wil eenzijdige afhankelijkheid van Microsoft afbouwen",
-      "summary": "In een Kamerbrief schrijft het kabinet, mede namens de staatssecretaris voor Digitale Economie en Soevereiniteit, hoe het de afhankelijkheid van Microsoft binnen de overheid wil verkleinen. Het gaat onder meer in op stresstesten voor uitval of afsluiting van diensten.",
-      "source": "Dutch IT Channel",
-      "url": "https://www.dutchitchannel.nl/news/767789/kabinet-wil-af-van-eenzijdige-microsoft-afhankelijkheid"
-    },
-    {
-      "date": "2026-12-13",
-      "cat": "Economie",
-      "title": "Franse Industrial Accelerator Act loopt vast",
-      "summary": "Het Franse voorstel om subsidies en overheidsopdrachten in strategische sectoren voor te behouden aan Europese bedrijven kwam deze week niet verder in Brussel.",
-      "source": "AI Podium",
-      "url": "https://ai-podium.com/eu-ai-sovereignty-top-10-13-december-2026/"
     }
   ]
 };
