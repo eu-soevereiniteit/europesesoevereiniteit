@@ -1,8 +1,24 @@
 window.NEWS = {
-  "updated": "2026-12-30T07:00:00+01:00",
-  "headline": "Match Act gaat op 1 januari in zonder Trumps handtekening; diezelfde dag valt Russisch LNG weg bij de laagste gasvoorraad in vijf jaar",
-  "summary": "De afgelopen twee weken verlengde de EU de sancties tegen Rusland, kreeg TikTok een recordboete onder de DSA en werden de laatste SAFE-defensieleningen verdeeld. De Amerikaanse Match Act wordt op 1 januari wet zonder dat Trump tekent, terwijl China dreigt met maatregelen rond zeldzame aarden en Europa klem zit tussen beide grootmachten; dezelfde dag valt het Russische LNG weg bij een gasopslag die nauwelijks halfvol is. Rond de jaarwisseling testten Russische raketten en drones het oostelijke luchtruim, en de Amerikaanse aanval op Cuba bracht de EU tot kritiek, al bleek de eenheid broos toen Slowakije een gezamenlijke verklaring blokkeerde en Fico bij Poetin op bezoek ging.",
+  "updated": "2026-12-31T07:00:00+01:00",
+  "headline": "Op 1 januari wordt de Match Act wet en stopt Russisch LNG; Litouwen neemt het EU-voorzitterschap over met defensie bovenaan",
+  "summary": "De afgelopen twee weken verlengde de EU de sancties tegen Rusland, kreeg TikTok een recordboete onder de DSA en werden de laatste SAFE-defensieleningen verdeeld; Oekraïne zet nu €1 miljard uit de EU-lening in voor wapenproductie in eigen land en in de EU. Morgen wordt de Amerikaanse Match Act wet zonder Trumps handtekening, terwijl China dreigt met maatregelen rond zeldzame aarden, en valt het Russische LNG weg bij een gasopslag die nauwelijks halfvol is. Russische raketten en drones testten rond de feestdagen het oostelijke luchtruim, en de Amerikaanse aanval op Cuba legde de broze Europese eenheid bloot toen Slowakije een gezamenlijke verklaring blokkeerde.",
   "items": [
+    {
+      "date": "2026-12-30",
+      "cat": "Defensie",
+      "title": "Oekraïne steekt €1 miljard uit EU-lening in eigen en Europese wapenproductie",
+      "summary": "Oekraïne gebruikt €1 miljard van het geld voor volgend jaar uit de EU-steunlening om productie op te schalen van lucht- en raketverdediging, raketten en munitie, en drones inclusief antidronesystemen, in Oekraïne en in EU-landen. Het directoraat-generaal Defensie-industrie en Ruimtevaart van de Commissie voert het uit. Eerder deze maand ontving Kyiv de laatste €8,4 miljard voor 2026, waarmee het totaal dit jaar op €28,3 miljard kwam.",
+      "source": "Defence Industry Europe",
+      "url": "https://defence-industry.eu/ukraine-will-spend-e1-billion-of-its-eu-defence-loan-on-drones-missiles-and-air-defence-production/"
+    },
+    {
+      "date": "2026-12-30",
+      "cat": "Defensie",
+      "title": "Jaaroverzicht: Europese defensie-industrie profiteert van herbewapening, FCAS strandt",
+      "summary": "Door de recordbestedingen aan defensie was 2026 een sterk jaar voor grote Europese wapenbedrijven als BAE Systems, Leonardo en Saab, en voor nieuwkomers zoals de Finse radarsatellietmaker ICEYE. Tegelijk liep het Frans-Duits-Spaanse gevechtsvliegtuigproject FCAS vast, een tegenvaller voor Europese samenwerking.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/global/europe/2026/12/30/europes-2026-defense-winners-include-bae-saab-iceye-fcas-collapses/"
+    },
     {
       "date": "2026-12-29",
       "cat": "Politiek",
@@ -466,22 +482,6 @@ window.NEWS = {
       "summary": "Op de top van 16–17 december herhaalden de leiders hun steun voor Oekraïne en spraken ze af dat alle resterende onderhandelingsclusters voor Oekraïne en Moldavië dit jaar open moeten. Ook werd nieuwe defensiesamenwerking met Kyiv besproken.",
       "source": "IRIA News",
       "url": "https://www.ir-ia.com/news/eu-leaders-back-ukraine-and-sign-landmark-trade-deal-with-india-at-brussels-summit/"
-    },
-    {
-      "date": "2026-12-17",
-      "cat": "Politiek",
-      "title": "Akkoord over EU-meerjarenbegroting schuift door naar januari",
-      "summary": "De onderhandelingen over de begroting 2028–2034, waarin ook geld voor defensie en technologie zit, zijn uitgesteld tot januari 2027, mede door de politieke situatie in Spanje.",
-      "source": "Rio Times",
-      "url": "https://www.riotimesonline.com/europe-intelligence-brief-thursday-december-17-2026/"
-    },
-    {
-      "date": "2026-12-16",
-      "cat": "Economie",
-      "title": "EU en India tekenen omvangrijk handelsakkoord",
-      "summary": "Na bijna twintig jaar onderhandelen ondertekenden de EU en India in Brussel een vrijhandelsakkoord voor een markt van twee miljard mensen. Brussel ziet het als onderdeel van de strategie om handelsrelaties te spreiden; het Europees Parlement moet nog instemmen.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/my-europe/2026/12/16/eu-and-india-sign-landmark-trade-deal-creating-a-market-of-2-billion-people"
     }
   ]
 };
