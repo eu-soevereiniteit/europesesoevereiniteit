@@ -1,8 +1,56 @@
 window.NEWS = {
-  "updated": "2026-12-31T07:00:00+01:00",
-  "headline": "Op 1 januari wordt de Match Act wet en stopt Russisch LNG; Litouwen neemt het EU-voorzitterschap over met defensie bovenaan",
-  "summary": "De afgelopen twee weken verlengde de EU de sancties tegen Rusland, kreeg TikTok een recordboete onder de DSA en werden de laatste SAFE-defensieleningen verdeeld; Oekraïne zet nu €1 miljard uit de EU-lening in voor wapenproductie in eigen land en in de EU. Morgen wordt de Amerikaanse Match Act wet zonder Trumps handtekening, terwijl China dreigt met maatregelen rond zeldzame aarden, en valt het Russische LNG weg bij een gasopslag die nauwelijks halfvol is. Russische raketten en drones testten rond de feestdagen het oostelijke luchtruim, en de Amerikaanse aanval op Cuba legde de broze Europese eenheid bloot toen Slowakije een gezamenlijke verklaring blokkeerde.",
+  "updated": "2027-01-01T07:00:00+01:00",
+  "headline": "Europa begint 2027 met Match Act als wet en einde van Russisch LNG; Litouwen neemt EU-voorzitterschap over",
+  "summary": "De afgelopen twee weken verlengde de EU de sancties tegen Rusland, kreeg TikTok een recordboete onder de DSA en stak Oekraïne €1 miljard uit de EU-lening in wapenproductie. Nu de Amerikaanse Match Act wet wordt en China dreigt met maatregelen rond zeldzame aarden, en het laatste Russische LNG wegvalt bij een lage gasvoorraad, staan chips en energie centraal bij de start van het Litouwse voorzitterschap. Russische raketten en drones testten het oostelijke luchtruim, waarop Duitsland en Frankrijk aansturen op sterkere luchtverdediging aan de oostflank.",
   "items": [
+    {
+      "date": "2027-01-01",
+      "cat": "Politiek",
+      "title": "Litouwen neemt EU-voorzitterschap over met veiligheid en uitbreiding voorop",
+      "summary": "Litouwen zit tot 30 juni de Raad van de EU voor. Defensie en veiligheid, steun aan Oekraïne, uitbreiding van de Unie, concurrentievermogen en de onderhandelingen over de volgende meerjarenbegroting staan bovenaan de agenda.",
+      "source": "Raad van de EU",
+      "url": "https://lithuanian-presidency.consilium.europa.eu/en/"
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "Economie",
+      "title": "Match Act wordt wet; China houdt zwaarste tegenzet voorlopig achter",
+      "summary": "De Amerikaanse chipexportwet met de Match Act gaat rond de jaarwisseling in, al is de precieze datum onduidelijk. Chinese adviseurs verwachten eerst een waarschuwing en pas later zwaardere maatregelen zoals beperkingen op zeldzame aarden; de kernregels voor bondgenoten als Nederland kunnen door overleg en uitzonderingen tot de tweede helft van 2027 op zich laten wachten.",
+      "source": "The Asia Business Daily",
+      "url": "https://view.asiae.co.kr/en/article/2026123110004752431"
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "Defensie",
+      "title": "Duitsland onderhandelt over raketverdedigingsradars in Polen en Roemenië",
+      "summary": "Berlijn wil minstens vier langeafstandsradars van Hensoldt en Elta op de oostflank van de NAVO plaatsen, wat Europa een eigen vroegtijdig waarschuwingsnetwerk zou geven. Analisten wijzen erop dat de Europese luchtverdediging zelf nog ongelijk verdeeld en onderbevoorraad is.",
+      "source": "Asia Times",
+      "url": "https://asiatimes.com/2026/12/radar-talks-expose-europes-fragile-missile-shield-against-russia/"
+    },
+    {
+      "date": "2026-12-31",
+      "cat": "Digitaal & AI",
+      "title": "EU voerde DMA-handhaving op en richt zich in 2027 op AI en cloud",
+      "summary": "Brussel deelde in 2026 nieuwe boetes uit aan techreuzen die eigen diensten bevoordelen. De eerste evaluatie van de Digital Markets Act wijst kunstmatige intelligentie en cloud aan als prioriteiten voor het toezicht.",
+      "source": "European Perspectives",
+      "url": "https://euperspectives.eu/2026/12/eu-digital-markets-act-big-tech-enforcement-ai-cloud-2026/"
+    },
+    {
+      "date": "2026-12-30",
+      "cat": "Digitaal & AI",
+      "title": "Routekaart: elke overheidsorganisatie eind 2027 een plan voor digitale autonomie",
+      "summary": "De routekaart digitale autonomie moet Rijk, gemeenten, provincies, waterschappen en publieke dienstverleners tot 2030 minder afhankelijk maken van een handvol techbedrijven. Als eerste stap moeten alle organisaties uiterlijk eind 2027 een eigen actieplan hebben.",
+      "source": "Digitale Overheid",
+      "url": "https://digitaleoverheid.nl/nieuws-nds/routekaart-digitale-autonomie-stappen-naar-actie"
+    },
+    {
+      "date": "2026-12-30",
+      "cat": "Defensie",
+      "title": "Franse luchtmachtchef wil luchtverdediging tot over de grens met Oekraïne",
+      "summary": "De Franse luchtmachtchef roept bondgenoten op afspraken te maken over het onderscheppen van Russische raketten en drones voordat ze NAVO-gebied bereiken. Een Oekraïens open-sourceproject telde dit jaar vijftig Russische schendingen van NAVO-luchtruim; Polen bevestigde dat de drone die op zijn grondgebied neerkwam Russisch was.",
+      "source": "Euromaidan Press",
+      "url": "https://euromaidanpress.com/2026/12/30/french-air-force-chief-wants-allies-to-agree-on-air-defenses-that-reach-past-natos-eastern-edge-and-over-ukraines-border/"
+    },
     {
       "date": "2026-12-30",
       "cat": "Defensie",
@@ -434,54 +482,6 @@ window.NEWS = {
       "summary": "Vanaf 2028 levert een Amerikaans bedrijf de clouddienst achter onder meer de BelastingTelefoon. Staatssecretaris Eerenberg erkent de risico's voor de digitale onafhankelijkheid en wil die beperken met dubbele versleuteling; de aanbesteding stoppen zou volgens hem grote juridische risico's geven.",
       "source": "NL Times",
       "url": "https://nltimes.nl/2026/12/17/american-company-handle-cloud-services-dutch-tax-administration-2028"
-    },
-    {
-      "date": "2026-12-17",
-      "cat": "Digitaal & AI",
-      "title": "Mistral leent €229 miljoen voor extra Europese AI-rekenkracht",
-      "summary": "Het Franse AI-bedrijf breidt met leningen van zes banken zijn rekencluster in Les Ulis bij Parijs uit, met een garantie van de Franse staat. Mistral wil eind 2027 over 200 megawatt aan rekencapaciteit in Europa beschikken.",
-      "source": "BeBeez International",
-      "url": "https://bebeez.eu/2026/12/17/mistral-ai-secures-e229m-in-state-backed-debt-funding/"
-    },
-    {
-      "date": "2026-12-17",
-      "cat": "Politiek",
-      "title": "22e sanctiepakket: economische sancties tegen Rusland verlengd tot 2029",
-      "summary": "De lidstaten namen het 22e sanctiepakket aan. De economische sancties gelden voortaan 36 maanden in plaats van 12, en het pakket richt zich onder meer op Russische banken, cryptoplatforms en tankers die in Rusland verzekerd zijn.",
-      "source": "Europese Commissie",
-      "url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en"
-    },
-    {
-      "date": "2026-12-17",
-      "cat": "Defensie",
-      "title": "Noordse landen bundelen luchtmachten tot vloot van circa 250 toestellen",
-      "summary": "Zweden, Finland, Noorwegen en Denemarken werken onder de noemer Nordic Air Power toe naar één gezamenlijk inzetbare luchtmacht met F-35's en Gripens. Doel is direct samen te kunnen optreden bij een crisis, zonder te wachten op bredere NAVO-mobilisatie.",
-      "source": "Reuters (via The Star)",
-      "url": "https://www.thestar.com.my/news/world/2026/12/17/peacemakers-turned-preppers-nordics-unite-air-power-to-deter-russia"
-    },
-    {
-      "date": "2026-12-17",
-      "cat": "Digitaal & AI",
-      "title": "Recordboete van €1,91 miljard voor TikTok onder de DSA",
-      "summary": "De Commissie beboette TikTok met €1,91 miljard omdat het platform de schade van zijn verslavende ontwerp voor gebruikers, vooral minderjarigen, onvoldoende had beoordeeld en beperkt. TikTok moet eind mei 2027 een plan indienen om onder meer oneindig scrollen aan te passen en gaat in beroep. Het is de hoogste boete onder de Digital Services Act tot nu toe.",
-      "source": "Europese Commissie",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
-    },
-    {
-      "date": "2026-12-17",
-      "cat": "Defensie",
-      "title": "Laatste €12,7 miljard SAFE-defensieleningen verdeeld",
-      "summary": "De Commissie verdeelde voorlopig het resterende SAFE-geld over tien lidstaten, waaronder Denemarken, Tsjechië en Roemenië. Daarmee krijgen 21 van de 27 lidstaten samen €141 miljard aan goedkope leningen voor defensie-aankopen. Slowakije ontving dezelfde dag een eerste betaling van €347,5 miljoen.",
-      "source": "Europese Commissie",
-      "url": "https://defence-industry-space.ec.europa.eu/commission-announces-tentative-allocation-remaining-eur127-billion-under-safe-2026-12-17_en"
-    },
-    {
-      "date": "2026-12-17",
-      "cat": "Politiek",
-      "title": "Europese Raad: steun aan Oekraïne en meer defensiesamenwerking",
-      "summary": "Op de top van 16–17 december herhaalden de leiders hun steun voor Oekraïne en spraken ze af dat alle resterende onderhandelingsclusters voor Oekraïne en Moldavië dit jaar open moeten. Ook werd nieuwe defensiesamenwerking met Kyiv besproken.",
-      "source": "IRIA News",
-      "url": "https://www.ir-ia.com/news/eu-leaders-back-ukraine-and-sign-landmark-trade-deal-with-india-at-brussels-summit/"
     }
   ]
 };
