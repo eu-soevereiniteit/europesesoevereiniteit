@@ -1,8 +1,40 @@
 window.NEWS = {
-  "updated": "2027-01-01T07:00:00+01:00",
-  "headline": "Europa begint 2027 met Match Act als wet en einde van Russisch LNG; Litouwen neemt EU-voorzitterschap over",
-  "summary": "De afgelopen twee weken verlengde de EU de sancties tegen Rusland, kreeg TikTok een recordboete onder de DSA en stak Oekraïne €1 miljard uit de EU-lening in wapenproductie. Nu de Amerikaanse Match Act wet wordt en China dreigt met maatregelen rond zeldzame aarden, en het laatste Russische LNG wegvalt bij een lage gasvoorraad, staan chips en energie centraal bij de start van het Litouwse voorzitterschap. Russische raketten en drones testten het oostelijke luchtruim, waarop Duitsland en Frankrijk aansturen op sterkere luchtverdediging aan de oostflank.",
+  "updated": "2027-01-02T06:48:55+01:00",
+  "headline": "EU-verbod op Russisch LNG nu van kracht; Von der Leyen wil van 2027 een beslissend jaar voor Europese onafhankelijkheid maken",
+  "summary": "De afgelopen twee weken werd de Amerikaanse Match Act wet en dreigde China met tegenmaatregelen rond zeldzame aarden, terwijl Nederland en de Commissie zich blijven verzetten tegen de gevolgen voor ASML. Sinds 1 januari is Russisch LNG volledig uit de EU geweerd bij een lage gasvoorraad, en neemt Litouwen het EU-voorzitterschap over met defensie en de meerjarenbegroting bovenaan de agenda. Russische raketten en drones boven Finland en Polen zetten luchtverdediging aan de oostflank op de agenda, terwijl in januari nieuwe vredesgesprekken over Oekraïne volgen.",
   "items": [
+    {
+      "date": "2027-01-01",
+      "cat": "Energie",
+      "title": "EU-verbod op Russisch LNG van kracht; Yamal verliest grootste afzetmarkt",
+      "summary": "Sinds middernacht mag er geen Russisch vloeibaar gas meer de EU in, ook niet onder langlopende contracten. De EU nam in 2026 nog ruim 15 miljoen ton af en was goed voor ongeveer 80 procent van de export van de Arctische Yamal-fabriek; Moskou noemt het verbod energetische zelfmoord en wil de ladingen elders verkopen.",
+      "source": "UNITED24 Media",
+      "url": "https://united24media.com/world/eu-ban-on-russian-lng-takes-effect-cutting-off-russias-arctic-gas-exports-to-europe-25742"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "Politiek",
+      "title": "Von der Leyen: 2027 moet beslissend jaar worden voor Europese onafhankelijkheid",
+      "summary": "In haar nieuwjaarsboodschap riep Commissievoorzitter Von der Leyen op om van 2027 een bepalend jaar te maken voor de strategische onafhankelijkheid, innovatie en economische kracht van Europa. Ze noemde daarbij ook het versterken van internationale handelspartnerschappen.",
+      "source": "The Tribune (ANI)",
+      "url": "https://www.tribuneindia.com/news/world/europe-must-make-2027-a-defining-year-for-stretegic-independence-eu-president-ursula-von-der-leyen-extends-new-year-greetings"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "Politiek",
+      "title": "Nieuwjaarsbestand in Oekraïne; nieuwe vredesgesprekken in januari",
+      "summary": "Rusland en Oekraïne wisselden tijdens het door de VS bemiddelde nieuwjaarsbestand honderden krijgsgevangenen uit, al meldden beide kanten schendingen. Volgens het Kremlin volgt in januari een nieuwe gespreksronde in Abu Dhabi, maar Moskou blijft een volledige regeling eisen in plaats van een staakt-het-vuren.",
+      "source": "bne IntelliNews",
+      "url": "https://www.intellinews.com/ukraine-peace-talks-to-resume-in-january-but-russias-terms-are-unchanged/"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "Defensie",
+      "title": "Experts verwachten in 2027 meer Russische hybride aanvallen op Europa",
+      "summary": "Europese functionarissen en deskundigen waarschuwen dat Rusland zijn campagne van drone-invallen, cyberaanvallen, sabotage en aanslagplannen tegen NAVO-landen dit jaar verder opvoert. Zij vrezen dat die acties vaker dodelijk kunnen worden.",
+      "source": "To Vima",
+      "url": "https://www.tovima.com/world/russia-expected-to-escalate-hybrid-attacks-on-europe-in-2027"
+    },
     {
       "date": "2027-01-01",
       "cat": "Politiek",
@@ -450,38 +482,6 @@ window.NEWS = {
       "summary": "Staatssecretaris voor Digitale Economie en Soevereiniteit Aerdts stuurde de Europese Commissie voorstellen voor de evaluatie van de Digital Services Act. Nederland wil duidelijkere plichten voor hostingbedrijven en platforms, sterker toezicht, meer toegang voor onderzoekers en betere rechtsmiddelen voor gebruikers.",
       "source": "Rijksoverheid (via OpenNieuwsbank)",
       "url": "https://www.opennieuwsbank.nl/rijksoverheid/2026/12/18/nederland-wil-duidelijkere-maatregelen-en-versterking-van-toezicht-op-platforms-en-hostingbedrijven"
-    },
-    {
-      "date": "2026-12-18",
-      "cat": "Defensie",
-      "title": "Evaluatie EDIRPA: samen inkopen maakt defensie weerbaarder",
-      "summary": "De Commissie publiceerde de evaluatie van EDIRPA, de regeling die gezamenlijke defensie-aankopen door lidstaten beloont. Volgens het rapport gaven gebundelde orders fabrikanten meer zekerheid om productie op peil te houden of uit te breiden en verbeterde de leveringszekerheid; EDIP en SAFE moeten die aanpak voortzetten.",
-      "source": "Europese Commissie",
-      "url": "https://defence-industry-space.ec.europa.eu/commission-report-confirms-common-procurement-key-strengthening-defence-readiness-2026-12-18_en"
-    },
-    {
-      "date": "2026-12-18",
-      "cat": "Energie",
-      "title": "Lidstaten oneens over nieuwe regels voor gasopslag",
-      "summary": "Over het voorstel om de Europese verplichting tot 90 procent gevulde gasopslag te laten vervallen lopen de meningen uiteen. Oostenrijk wil meer vrijheid, Duitsland juist bindende nationale opslagplichten met sancties. Het Litouwse voorzitterschap wil vóór juli 2027 een akkoord.",
-      "source": "EU Perspectives",
-      "url": "https://euperspectives.eu/2026/12/eu-energy-security-framework-gas-storage/"
-    },
-    {
-      "date": "2026-12-18",
-      "cat": "Energie",
-      "title": "Russisch LNG vanaf 1 januari de EU uit, midden in de winter",
-      "summary": "Op 1 januari gaat het volledige EU-verbod op Russisch LNG in, ook voor langlopende contracten. Rusland is de op één na grootste LNG-leverancier van Europa en de gasopslag staat voor de tijd van het jaar historisch laag, waardoor Europese kopers fors moeten concurreren om vervangende ladingen.",
-      "source": "Energy Connects (Bloomberg)",
-      "url": "https://www.energyconnects.com/news/gas-lng/2026/december/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter/"
-    },
-    {
-      "date": "2026-12-17",
-      "cat": "Digitaal & AI",
-      "title": "Belastingdienst stapt voor telefoonplatform over op Amerikaanse cloud",
-      "summary": "Vanaf 2028 levert een Amerikaans bedrijf de clouddienst achter onder meer de BelastingTelefoon. Staatssecretaris Eerenberg erkent de risico's voor de digitale onafhankelijkheid en wil die beperken met dubbele versleuteling; de aanbesteding stoppen zou volgens hem grote juridische risico's geven.",
-      "source": "NL Times",
-      "url": "https://nltimes.nl/2026/12/17/american-company-handle-cloud-services-dutch-tax-administration-2028"
     }
   ]
 };
